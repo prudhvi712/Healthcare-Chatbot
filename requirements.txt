@@ -1,0 +1,5 @@
+Flask==2.3.2
+nltk==3.8.1
+SQLAlchemy==2.0.27
+sqlite3
+
